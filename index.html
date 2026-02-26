@@ -316,7 +316,7 @@ function renderAll() {
 
   // stats
   document.getElementById('stats').innerHTML=[
-    {l:'Проигравших',v:los,s:'из '+C.length+' компаний',cl:'red'},
+    {l:'Проигравших',v:los,s:'',cl:'red'},
     {l:'Макс. падение',v:(()=>{
         const worst = chg[0];
         return worst ? worst.t+' '+worst.ch.toFixed(0)+'%' : '—';
